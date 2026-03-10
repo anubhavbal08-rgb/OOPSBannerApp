@@ -1,16 +1,16 @@
 /**
  * OOPSBannerApp
- * Use Case 4: Print OOPS banner using String array and loop
+ * Use Case 5: Print OOPS banner using array initialization with String.join()
  *
  * @author Shubham
- * @version 4.0
+ * @version 5.0
  */
 
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
 
-        // Banner lines stored in array
+        // Array declaration + initialization together
         String[] banner = {
             String.join(" ", " ***** ", " ***** ", " ***** ", " ****** "),
             String.join(" ", "*     *", "*     *", "*     *", "*     *"),
